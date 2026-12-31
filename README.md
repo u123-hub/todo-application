@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # My Daily Tasks - Todo Application
 
@@ -28,3 +29,6 @@ priorities, and task status.
 ## Project Developer
 Full Stack Development with MERN
 DigiSkills 3.0 Batch-05
+=======
+# todo-application
+>>>>>>> 257a0f87c52bc1d61468389ba01e296085001772
